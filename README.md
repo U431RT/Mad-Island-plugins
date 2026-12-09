@@ -33,6 +33,7 @@ BepInEx 5.4.x (Mono) plugins for **Mad Island**.
 | Universal Equip | 通用装备 | lift per-body equipment restrictions |
 | Cheat Console | 作弊控制台 | single-player testing console (F8) |
 | Character Template | 角色模板 | custom starting stat block |
+| Skinsuit | 皮物 | wear NPCs as suits, control their bodies (grotesque; no sexual content) |
 | Character Trait | 角色特质 | WC3-style primary attribute for the protagonists |
 
 Each release carries **the compiled DLL and the matching source archive**.
