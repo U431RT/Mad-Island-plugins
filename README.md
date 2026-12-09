@@ -1,9 +1,23 @@
 # Mad Island Plugins / 疯狂岛插件
 
-BepInEx 5.4.x (Mono) plugins for **Mad Island**, built and tested against the Steam release.
+BepInEx 5.4.x (Mono) plugins for **Mad Island**.
 
 **All downloads are in [Releases](../../releases). One release per plugin.**
 **所有下载都在 [Releases](../../releases)，一个插件一个 Release。**
+
+---
+
+## Compatibility / 兼容版本
+
+- Built and tested against **Mad Island V0.5.12.6 (Steam release build)**.
+- **The beta branch is NOT supported.** The beta build differs in several APIs the plugins rely on, and was tested and found incompatible, so it was left out on purpose.
+- New game updates are tracked on the **release branch**. When the release build changes, updated plugin builds are added here under new release tags; older tags stay for the previous game version.
+
+中文：
+
+- 本仓库的插件基于 **正式版 V0.5.12.6** 构建并测试。
+- **不支持 beta 分支**：beta 版改动了一批插件所依赖的接口，实测存在不兼容问题，因此没有做适配。
+- 后续游戏更新以**正式版**为准。正式版一旦变动，会按新标签发布适配后的版本；旧标签保留，对应旧游戏版本。
 
 ---
 
