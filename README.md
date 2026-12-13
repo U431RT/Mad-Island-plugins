@@ -7,6 +7,23 @@ BepInEx 5.4.x (Mono) plugins for **Mad Island**.
 
 ---
 
+
+## Version lines / 版本线
+
+This repository now serves **two game versions**:
+
+| Game build | Releases | Tag suffix |
+|---|---|---|
+| **0.6.0.16** (beta_open) | current, recommended for beta players | `-0.6` |
+| **0.5.12.6** (Steam release) | older, kept for the release branch | no suffix |
+
+本仓库现在同时提供两条版本线：**0.6.0.16（beta）** 的 Release 带 `-0.6` 后缀；
+**0.5.12.6（正式版）** 的是不带后缀的旧版本。
+
+> The `modpack-0.6.0.16-20261211` prerelease is a full mod-pack snapshot from 2026-12-11;
+> the per-plugin `-0.6` releases are newer and take precedence.
+> 整合包快照是 12-11 的，**以各插件带 `-0.6` 的 Release 为准**（更新）。
+
 ## Compatibility / 兼容版本
 
 - Built and tested against **Mad Island V0.5.12.6 (Steam release build)**.
