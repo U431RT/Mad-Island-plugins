@@ -21,7 +21,6 @@ This repository now serves **three game versions**:
 - **0.6.1.1 (default branch, 2026-12-25)** added a dodge action (press Q to switch between guarding and dodging)
   and changed a few game method signatures (`CommonStates.DamageCheck` overloads, `ItemManager.GetItem` gained
   `bool crafted = false`). The `-default` releases are built for 0.6.1.1. **All older releases are kept.**
-- The `modpack-0.6.0.16-20261211` prerelease is a full mod-pack snapshot from 2026-12-11.
 - 中文：带 `-default` 后缀的是 **0.6.1.1（Steam 默认分支）** 版本；`-0.6` 是旧的 0.6.0.16 beta；不带后缀的是旧的 0.5.12.6。
   **旧 Release 全部保留，不删。**
 
