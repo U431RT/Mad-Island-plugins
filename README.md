@@ -10,31 +10,26 @@ BepInEx 5.4.x (Mono) plugins for **Mad Island**.
 
 ## Version lines / 版本线
 
-This repository now serves **two game versions**:
+This repository now serves **three game versions**:
 
 | Game build | Releases | Tag suffix |
 |---|---|---|
-| **0.6.0.16** (beta_open) | current, recommended for beta players | `-0.6` |
-| **0.5.12.6** (Steam release) | older, kept for the release branch | no suffix |
+| **0.6.1.1** (Steam **default** branch) | current, recommended for everyone | `-default` |
+| 0.6.0.16 (beta_open, 2026-12) | older beta line, kept | `-0.6` |
+| 0.5.12.6 (old Steam release) | oldest, kept | no suffix |
 
-本仓库现在同时提供两条版本线：**0.6.0.16（beta）** 的 Release 带 `-0.6` 后缀；
-**0.5.12.6（正式版）** 的是不带后缀的旧版本。
-
-> The `modpack-0.6.0.16-20261211` prerelease is a full mod-pack snapshot from 2026-12-11;
-> the per-plugin `-0.6` releases are newer and take precedence.
-> 整合包快照是 12-11 的，**以各插件带 `-0.6` 的 Release 为准**（更新）。
+- **0.6.1.1 (default branch, 2026-12-25)** added a dodge action (press Q to switch between guarding and dodging)
+  and changed a few game method signatures (`CommonStates.DamageCheck` overloads, `ItemManager.GetItem` gained
+  `bool crafted = false`). The `-default` releases are built for 0.6.1.1. **All older releases are kept.**
+- The `modpack-0.6.0.16-20261211` prerelease is a full mod-pack snapshot from 2026-12-11.
+- 中文：带 `-default` 后缀的是 **0.6.1.1（Steam 默认分支）** 版本；`-0.6` 是旧的 0.6.0.16 beta；不带后缀的是旧的 0.5.12.6。
+  **旧 Release 全部保留，不删。**
 
 ## Compatibility / 兼容版本
 
-- Built and tested against **Mad Island V0.5.12.6 (Steam release build)**.
-- **The beta branch is NOT supported.** The beta build differs in several APIs the plugins rely on, and was tested and found incompatible, so it was left out on purpose.
-- New game updates are tracked on the **release branch**. When the release build changes, updated plugin builds are added here under new release tags; older tags stay for the previous game version.
-
-中文：
-
-- 本仓库的插件基于 **正式版 V0.5.12.6** 构建并测试。
-- **不支持 beta 分支**：beta 版改动了一批插件所依赖的接口，实测存在不兼容问题，因此没有做适配。
-- 后续游戏更新以**正式版**为准。正式版一旦变动，会按新标签发布适配后的版本；旧标签保留，对应旧游戏版本。
+- Current target: **Mad Island 0.6.1.1** (Steam default branch) → use the `-default` releases.
+- For 0.6.0.16 beta use the `-0.6` releases; for 0.5.12.6 use the releases without a suffix (legacy).
+- 中文：当前目标版本 **0.6.1.1（正式默认分支）**，用 `-default`；0.6.0.16 beta 用 `-0.6`；0.5.12.6 用不带后缀的旧版。
 
 ---
 
